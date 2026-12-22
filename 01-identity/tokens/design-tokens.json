@@ -1,0 +1,31 @@
+{
+  "brand": "[UNRESOLVED]",
+  "theme": "dark",
+  "colors": {
+    "bgBase": {
+      "hex": "[UNRESOLVED]",
+      "rgb": "[UNRESOLVED]"
+    },
+    "bgSurface": {
+      "hex": "[UNRESOLVED]",
+      "rgb": "[UNRESOLVED]"
+    },
+    "textPrimary": {
+      "hex": "[UNRESOLVED]",
+      "rgb": "[UNRESOLVED]"
+    },
+    "accentPrimary": {
+      "hex": "[UNRESOLVED]",
+      "rgb": "[UNRESOLVED]"
+    }
+  },
+  "typography": {
+    "uiFamily": "[UNRESOLVED]",
+    "monoFamily": "[UNRESOLVED]",
+    "basePx": 16
+  },
+  "geometry": {
+    "spaceUnitPx": 4,
+    "radiusPx": 8
+  }
+}

@@ -1,0 +1,51 @@
+# Quick by Quorfee Manifest
+# Source of truth for SCM/CI neutrality, ticket numbering, and hydration gate status.
+
+schema_version: "1.2"
+brand: "Quick by Quorfee"
+licence: "use-free-fork-free-concept-attributed"
+
+project:
+  name: "[UNRESOLVED]"
+  archetype: "[UNRESOLVED]"   # app | game | simulation | hybrid | library
+  status: "SEED"              # SEED | HYDRATING | BLOOM_READY | RELEASE_READY
+
+scm:
+  provider: "generic-git"     # generic-git | local | forgejo | gitea | gitlab | bitbucket | github
+  allow_vendor_cli: false
+  commit_trailers:
+    - "Ticket"
+    - "Role"
+
+ci:
+  provider: "local-hooks"     # local-hooks | self-hosted-lan | woodpecker | jenkins | gitlab-ci | none
+  vendor_actions_allowed: false
+  entrypoint: "./scripts/lint-seed.sh"
+
+tickets:
+  mode: "one-doc-per-item"
+  root: "04-execution/tickets"
+  templates: "04-execution/templates"
+  prefixes:
+    cr: "CR"
+    adr: "ADR"
+    task: "TASK"
+    reg: "REG"
+
+release:
+  enabled: false              # Set true (or pass --release) to enforce 06-distribution/ gates
+  directory: "06-distribution"
+
+hydration:
+  required_dirs:
+    - "00-seed"
+    - "01-identity"
+    - "02-governance"
+    - "03-product"
+    - "04-execution"
+    - "05-hydration"
+  optional_dirs:
+    - "06-distribution"
+  locked_invariants:
+    - "00-seed/ethos.md"
+    - "02-governance/challenge-protocol.md"

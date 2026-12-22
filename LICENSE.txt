@@ -1,0 +1,21 @@
+Quick by Quorfee — Free-Use & Fork Licence (Concept Attribution)
+
+Copyright (c) 2026 Quorfee (David Billingham). Original concept reserved.
+
+Permission is hereby granted, free of charge, to any person or entity to use,
+copy, modify, merge, publish, distribute, sublicense, and/or fork this
+bootstrapper framework and its templates for personal, educational, open-source,
+or commercial purposes, subject to the following conditions:
+
+1. Use free, fork free: No royalties, fees, or external telemetry are required.
+2. Original concept attribution: The original "Quick by Quorfee" seed-to-bloom
+   bootstrapper concept remains attributed to Quorfee. Retain this notice in
+   substantial copies or forks.
+
+DISCLAIMER:
+THE SOFTWARE AND TEMPLATES ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE FRAMEWORK OR ITS HYDRATED OUTPUTS.
